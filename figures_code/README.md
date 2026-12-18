@@ -30,9 +30,9 @@ single-column, line-numbered `paper/manuscript.tex`.
 | 6  | `fig_06_shpb.pdf` | Raw SHPB dynamic stress–strain curves (instrument data) |
 | 7  | `fig_07_brave.pdf` | Schematic — BRAVE data-flow architecture — `ai_generated/` |
 | 8  | `fig_08_affine.pdf` | **`make_affine_projection.py`** |
-| 9  | `fig_09_phase.pdf` | XRD diffraction patterns (instrument data) |
+| 9  | `fig_09_phase.pdf`; revised: `fig_09_phase_r1.pdf` | XRD diffraction patterns (instrument data) |
 | 10 | `fig_10_bse_sem.pdf` | BSE-SEM / EBSD micrographs + grain-size histograms (microscopy) |
-| 11 | `fig_11_tension.pdf` | Quasi-static tensile stress–strain curves (instrument data) |
+| 11 | `fig_11_tension.pdf`; revised: `fig_11_tension_r1.pdf` | Quasi-static tensile stress–strain curves (instrument data) |
 | 12 | `fig_12_hdyn.pdf` | **`make_figure13_hardness_bars.py`** |
 | 13 | `fig_13_dyn_qs_ratio.pdf` | **`make_figure14_ratio.py`** |
 | 14 | `fig_14_boxplot.pdf` | **`make_figure14_boxplots.py`** |

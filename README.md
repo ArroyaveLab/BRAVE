@@ -12,7 +12,7 @@ Al–V–Cr–Mn–Fe–Co–Ni–Cu compositional space across five mechanical 
 data/          Master experimental database
 code/          Analysis & modeling code (BBO, feasibility, Thermo-Calc, HEACalculator)
 figures_code/  Scripts, notebook, and prompts that generate the figures from data/
-paper/         Submitted manuscript, supplement, highlights, and final figures
+paper/         Manuscript (submitted and revised), supplement, highlights, and figures
 ```
 
 - **`data/HTMDEC_Y2_db.xlsx`** — master experimental database used to train the
@@ -49,8 +49,11 @@ paper/         Submitted manuscript, supplement, highlights, and final figures
   Information source `supplementary_information.tex` (two-column; cites
   `references.bib`; figures in `paper/Sup_figures/`) and its compiled
   `supplementary_information.pdf`; `highlights.pdf`;
-  `graphical_abstract.{png,pdf}`; and the final main-text figures
-  `fig_01_kkt` … `fig_20_benchmark`. Build both PDFs with `make paper`.
+  `graphical_abstract.{png,pdf}`; and the main-text figures
+  `fig_01_kkt` … `fig_20_benchmark`. The revised manuscript (revision R1, v2.0.0)
+  is `manuscript_r1.tex`; it uses the revised Figs. 9 and 11
+  (`fig_09_phase_r1.pdf`, `fig_11_tension_r1.pdf`) and the same remaining figures.
+  Build the PDFs with `make paper`.
 
 ## Element order
 
@@ -133,6 +136,12 @@ cd code/Probability_calculations && PYTHONPATH=.. python main.py
 
 ## Data availability
 
+The raw measurement files, the curated alloy-level dataset and the data dictionary for
+all Campaign 2 alloys are openly available in the Materials Data Facility,
+https://doi.org/10.18126/wzkf-mw83 (CC BY 4.0), and are described in a companion
+Data in Brief article (submitted). The scripts that reproduce the Data in Brief figures
+are in https://github.com/mrinalinimulukutla/C2_DiB (archived at https://doi.org/10.5281/zenodo.25395804).
+
 Per-iteration intermediate files (`o{1..5}_GT_y.csv`, `lhp.csv`, `tested_alloys.csv`,
 prior test CSVs, etc.) are part of the campaign workflow and are available on request.
 The master database `data/HTMDEC_Y2_db.xlsx` and the code in this repository are
@@ -141,8 +150,10 @@ sufficient to reproduce the modeling framework and all data-driven figures.
 ## Citation
 
 If you use this software or data, please cite the archived release
-(DOI [10.5281/zenodo.21253553](https://doi.org/10.5281/zenodo.21253553); see
-[CITATION.cff](CITATION.cff)) together with the accompanying BRAVE publication.
+(DOI [10.5281/zenodo.21253553](https://doi.org/10.5281/zenodo.21253553), which
+resolves to the latest version; see [CITATION.cff](CITATION.cff)) together with the
+accompanying BRAVE publication. Changes between versions are listed in
+[CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

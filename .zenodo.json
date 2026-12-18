@@ -1,8 +1,8 @@
 {
   "title": "BRAVE: Bayesian Risk-aware Alloy discovery and Exploration (HTMDEC Campaign 2)",
-  "description": "Representative code, data, and manuscript for HTMDEC Campaign 2 — a Bayesian batch optimization framework for high-throughput alloy discovery in the Al-V-Cr-Mn-Fe-Co-Ni-Cu compositional space across five mechanical objectives.",
+  "description": "Representative code, data, and manuscript for HTMDEC Campaign 2 — a Bayesian batch optimization framework for high-throughput alloy discovery in the Al-V-Cr-Mn-Fe-Co-Ni-Cu compositional space across five mechanical objectives. Version 2.0.0 accompanies the revised manuscript (revision R1): it adds the revised manuscript source and revised Figs. 9 and 11, updates the master database to the version deposited in the Materials Data Facility (https://doi.org/10.18126/wzkf-mw83), and links the dataset and its Data in Brief article.",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "access_right": "open",
   "keywords": [
@@ -41,5 +41,10 @@
     { "name": "Karaman, Ibrahim", "affiliation": "Texas A&M University" },
     { "name": "Srivastava, Ankit", "affiliation": "Texas A&M University" },
     { "name": "Arróyave, Raymundo", "affiliation": "Texas A&M University" }
+  ],
+  "related_identifiers": [
+    { "relation": "isSupplementTo", "identifier": "10.2139/ssrn.7242879", "scheme": "doi", "resource_type": "publication-preprint" },
+    { "relation": "references", "identifier": "10.18126/wzkf-mw83", "scheme": "doi", "resource_type": "dataset" },
+    { "relation": "isSupplementedBy", "identifier": "10.5281/zenodo.25395804", "scheme": "doi", "resource_type": "dataset" }
   ]
 }

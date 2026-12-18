@@ -6,7 +6,7 @@ export MPLBACKEND := Agg
 
 help:
 	@echo "make figures   Regenerate the data-driven figures from data/HTMDEC_Y2_db.xlsx into paper/"
-	@echo "make paper      Build paper/manuscript.pdf (requires latexmk + a full TeX distribution)"
+	@echo "make paper      Build paper/manuscript.pdf, paper/manuscript_r1.pdf and the SI (requires latexmk + a full TeX distribution)"
 	@echo "make clean-pyc  Remove Python bytecode caches"
 
 # Regenerate every script-produced figure from data/HTMDEC_Y2_db.xlsx. Scripts
@@ -25,6 +25,7 @@ figures:
 
 paper:
 	cd paper && latexmk -pdf manuscript.tex
+	cd paper && latexmk -pdf manuscript_r1.tex
 	cd paper && latexmk -pdf supplementary_information.tex
 
 clean-pyc:

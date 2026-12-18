@@ -8,8 +8,8 @@ abstract: >-
 type: software
 repository-code: "https://github.com/mrinalinimulukutla/BRAVE"
 license: MIT
-version: 1.0.0
-date-released: 2026-07-07
+version: 2.0.0
+date-released: 2026-12-18
 keywords:
   - Bayesian optimization
   - high-entropy alloys
@@ -113,3 +113,29 @@ authors:
   - given-names: Raymundo
     family-names: Arróyave
     affiliation: "Department of Materials Science and Engineering, Texas A&M University, College Station, TX, USA"
+references:
+  - type: article
+    title: "A BRAVE Alloy Design Campaign (Bayesian Risk-aware Alloy discoVery and Exploration)"
+    authors:
+      - family-names: Mulukutla
+        given-names: Mrinalini
+      - name: "et al."
+    doi: 10.2139/ssrn.7242879
+    notes: "SSRN preprint; revised manuscript submitted to Acta Materialia"
+  - type: data
+    title: "HTMDEC Campaign 2 dataset: composition, phase, processing, and quasi-static and dynamic mechanical properties of FCC Al-V-Cr-Mn-Fe-Co-Ni-Cu high-entropy alloys"
+    authors:
+      - family-names: Mulukutla
+        given-names: Mrinalini
+      - name: "et al."
+    publisher:
+      name: "Materials Data Facility"
+    doi: 10.18126/wzkf-mw83
+  - type: article
+    title: "Dataset of composition, phase, processing, and quasi-static and dynamic mechanical properties for FCC Al-V-Cr-Mn-Fe-Co-Ni-Cu high-entropy alloys from a Bayesian alloy design campaign"
+    authors:
+      - family-names: Mulukutla
+        given-names: Mrinalini
+      - name: "et al."
+    journal: "Data in Brief"
+    notes: "submitted"
